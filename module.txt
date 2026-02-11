@@ -1,0 +1,10 @@
+requests
+rich
+pyfiglet
+phonenumbers
+dnspython
+whois
+beautifulsoup4
+lxml
+shutil
+espeak
